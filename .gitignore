@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.env
+
+# Poetry
+poetry.lock
+
+# VSCode
+.vscode/
+
+# Docker
+**/dist/
+**/build/
+**/.pytest_cache/
+
+# OS
+.DS_Store
+Thumbs.db
